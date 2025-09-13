@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-container">
+
+    <!-- Username screen -->
+    <div id="username-screen" class="username-screen">
+      <h2>Injiza Username</h2>
+      <input type="text" id="username-input" placeholder="Izina ryawe...">
+      <button id="join-btn">Injira</button>
+    </div>
+
+    <!-- Chat screen -->
+    <div id="chat-screen" class="hidden">
+      <div class="top-bar">
+        <h3>💬 Real Chat</h3>
+        <div id="users-list" class="users-list"></div>
+      </div>
+
+      <div class="chat-box" id="chat-box"></div>
+
+      <div class="input-area">
+        <input type="text" id="message-input" placeholder="Andika message...">
+        <button id="send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Socket.io -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
